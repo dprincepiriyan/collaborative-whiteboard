@@ -1,0 +1,23 @@
+/* This styles the main page container */
+.appContainer {
+  min-height: 100vh;
+  background-color: #111827; /* bg-gray-900 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  padding: 1rem; /* p-4 */
+  font-family: sans-serif;
+}
+
+.title {
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: bold;
+  margin-bottom: 1rem; /* mb-4 */
+  color: #22d3ee; /* text-cyan-400 */
+}
+
+.subtitle {
+  margin-bottom: 1rem; /* mb-4 */
+  color: #9ca3af; /* text-gray-400 */
+}
